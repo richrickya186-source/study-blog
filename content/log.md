@@ -38,3 +38,6 @@ raw/content/wiki 各放一份 → 只 add 讀後筆記 → diff 改標籤 → co
 
 ## [2026-12-16] lab | Lab08 branch 與 PR（講義 5-1）
 switch -c update-about → 寫關於我 commit `2d8b0c3` → 切回 main 確認沒受影響 → push -u（不觸發部署）→ PR #1 → Files changed 審查 → Merge `4b29e94` → #13 ✅ → pull Fast-forward → branch -d、fetch --prune。見 [[labs/Lab08-branch與PR]]。
+
+## [2026-12-16] lab | Lab09 推錯敏感檔案的補救（講義 5-2）
+switch -c practice-mistake → 推 不該公開.md `a79f67d` → 觀念：先作廢金鑰 → git rm + .gitignore `f5cc4c6` → git show HEAD~1 內容還在 → branch -D、push --delete → commit 網址仍打得開（不屬於任何 branch）。見 [[labs/Lab09-推錯敏感檔案的補救]]。
