@@ -1,0 +1,64 @@
+---
+title: ckc102 學習筆記
+type: index
+created: 2026-12-14
+updated: 2026-12-16
+---
+
+![ckc102 學習筆記封面](attachments/cover.svg)
+
+這裡是我在**雲端網路資安就業班**的學習部落格：每學一段就寫一篇，整理成看得懂、找得到、做得出來的筆記。網站本身也是作品：用 [[concepts/Obsidian|Obsidian]] 寫、[[concepts/Git|Git]] 版控、推上 [[concepts/GitHub|GitHub]]，再由 [[concepts/GitHub-Actions|GitHub Actions]] 自動建置上線。
+
+## 從這裡開始
+
+> [!tip] 第一次來？
+> - 想知道這個網站怎麼做出來 → [[labs/Lab01-Obsidian部落格|Lab01 自動部署實作]]
+> - 想在自己電腦架同樣的環境 → [[labs/Setup01-環境建置|Setup01 環境建置]]
+> - 想先搞懂名詞 → [[concepts/DevOps|DevOps]]、[[concepts/CI-CD|CI-CD]]
+
+## 學習路線
+
+| 階段 | 主題 | 筆記 | 狀態 |
+|---|---|---|---|
+| 1 | 環境建置：Git、nvm、Node.js | [[labs/Setup01-環境建置\|Setup01]] | ✅ |
+| 2 | Git 基礎與第一次部署 | [[labs/Lab01-Obsidian部落格\|Lab01]] | ✅ |
+| 3 | 推上 GitHub 遠端儲存庫 | — | 進行中 |
+| 4 | GitHub Actions 自動建置、排錯 | — | ⏳ |
+| 5 | 在部署流程加上 test | — | ⏳ |
+| 6 | branch、PR 與合併衝突 | — | ⏳ |
+
+## 實作紀錄 labs
+
+| 筆記 | 內容 | 日期 |
+|---|---|---|
+| [[labs/Setup01-環境建置\|Setup01 環境建置]] | winget 失敗改用官方安裝檔、nvm 管理 Node 版本、換環境的處理方式 | 2026-12-16 |
+| [[labs/Lab01-Obsidian部落格\|Lab01 自動部署實作]] | 安裝 Git、init/add/commit/push、GitHub Pages、Actions 自動建置 | 2026-12-14 |
+
+## 概念卡 concepts
+
+**DevOps 與流程**
+- [[concepts/DevOps]]：開發與維運合作，用自動化把軟體穩定送上線
+- [[concepts/CI-CD]]：push 之後自動測試、自動發佈
+
+**Git 與 GitHub**
+- [[concepts/Git]]：分散式版本控制，記錄每次修改
+- [[concepts/GitHub]]：放 Git 儲存庫的雲端平台
+- [[concepts/GitHub-Actions]]：GitHub 內建的 CI/CD，用 YAML 寫 workflow
+- [[concepts/GitHub-Pages]]：GitHub 免費的靜態網站託管
+
+**寫作與網站工具**
+- [[concepts/Markdown]]：純文字標記語言，所有筆記的格式
+- [[concepts/Obsidian]]：以本機 Markdown 資料夾為資料庫的筆記軟體
+- [[concepts/靜態網站產生器]]：把 Markdown 轉成 HTML 的工具（本站用 Quartz）
+- [[concepts/LLM-Wiki]]：讓 LLM 幫忙整理、查詢筆記的知識管理方式
+
+## 這個網站怎麼運作
+
+```
+Obsidian 寫在 content/ ──git push──▶ GitHub ──Actions──▶ Quartz 建置 ──▶ 網站上線
+raw/（原始素材）、wiki/（概念卡草稿）只留在自己電腦，不公開
+```
+
+---
+
+[[log|操作日誌]] · 工具：Obsidian、Git、Node.js、Quartz 5、GitHub Pages
