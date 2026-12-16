@@ -32,3 +32,6 @@ raw/content/wiki 各放一份 → 只 add 讀後筆記 → diff 改標籤 → co
 
 ## [2026-12-16] lab | Lab06 從 Actions 紀錄除錯（講義 3-2）
 三站筆記 #3 ✅ → 故意少一個引號 #4 ❌（build 失敗、deploy 未執行）→ 從 Build Quartz 紀錄找到 content/練習壞掉.md 第 2 行 → 修好 #5 ✅ → git rm 刪除 #6 ✅。見 [[labs/Lab06-從Actions紀錄除錯]]。
+
+## [2026-12-16] lab | Lab07 部署流程加上 test（講義 4-1）
+先補齊 13 篇缺 date 的筆記 → 首頁補 date → 流程檔加 test 站、deploy 改 needs: test → git diff → push #8 ✅ → 沒標題的文章 #9 test ❌ deploy 未執行 → 補 title #10 ✅ → git rm #11 ✅。見 [[labs/Lab07-部署流程加上test]]。

@@ -28,13 +28,14 @@ date: 2026-12-16
 | 5 | 推上 GitHub 遠端儲存庫（講義 2-1） | [[labs/Lab04-推上GitHub與同步\|Lab04]] | ✅ |
 | 6 | GitHub Actions 自動建置並上線（講義 3-1） | [[labs/Lab05-Actions自動部署\|Lab05]] | ✅ |
 | 7 | 從 Actions 紀錄找出網站沒更新的原因（講義 3-2） | [[labs/Lab06-從Actions紀錄除錯\|Lab06]] | ✅ |
-| 8 | 在部署流程加上 test（講義 4-1） | — | 進行中 |
-| 9 | branch、PR 與合併衝突（講義 5～6） | — | ⏳ |
+| 8 | 在部署流程加上 test（講義 4-1） | [[labs/Lab07-部署流程加上test\|Lab07]] | ✅ |
+| 9 | branch、PR 與合併衝突（講義 5～6） | — | 進行中 |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab07-部署流程加上test\|Lab07 部署流程加上 test]] | build→test→deploy 三站、grep 檢查 title/date、test 擋下沒標題的文章、git diff 看懂配對 | 2026-12-16 |
 | [[labs/Lab06-從Actions紀錄除錯\|Lab06 從 Actions 紀錄除錯]] | 故意寫壞 frontmatter、build 失敗 deploy 不執行、四層路徑找錯誤、修正重新部署、git rm | 2026-12-16 |
 | [[labs/Lab05-Actions自動部署\|Lab05 Actions 自動部署]] | 官方流程檔改 3 處、開啟 Pages、push 觸發、build/deploy 兩站、網站驗收 | 2026-12-16 |
 | [[labs/Lab04-推上GitHub與同步\|Lab04 推上 GitHub 與同步]] | remote、push、在 GitHub 網頁修改、fetch、pull、fast-forward | 2026-12-16 |
