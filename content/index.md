@@ -16,6 +16,7 @@ date: 2026-12-16
 > - 想知道這個網站怎麼做出來 → [[labs/Lab01-Obsidian部落格|Lab01 自動部署實作]]
 > - 想在自己電腦架同樣的環境 → [[labs/Setup01-環境建置|Setup01 環境建置]]
 > - 想先搞懂名詞 → [[concepts/DevOps|DevOps]]、[[concepts/CI-CD|CI-CD]]
+> - 想認識我 → [[關於我]]
 
 ## 學習路線
 
@@ -29,12 +30,14 @@ date: 2026-12-16
 | 6 | GitHub Actions 自動建置並上線（講義 3-1） | [[labs/Lab05-Actions自動部署\|Lab05]] | ✅ |
 | 7 | 從 Actions 紀錄找出網站沒更新的原因（講義 3-2） | [[labs/Lab06-從Actions紀錄除錯\|Lab06]] | ✅ |
 | 8 | 在部署流程加上 test（講義 4-1） | [[labs/Lab07-部署流程加上test\|Lab07]] | ✅ |
-| 9 | branch、PR 與合併衝突（講義 5～6） | — | 進行中 |
+| 9 | 用 branch 和 PR 修改部落格（講義 5-1） | [[labs/Lab08-branch與PR\|Lab08]] | ✅ |
+| 10 | 推錯補救與合併衝突（講義 5-2～6） | — | 進行中 |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab08-branch與PR\|Lab08 branch 與 PR]] | switch -c 開 branch、切換時檔案跟著變、push -u、PR 審查 Files changed、Merge、pull、branch -d、fetch --prune | 2026-12-16 |
 | [[labs/Lab07-部署流程加上test\|Lab07 部署流程加上 test]] | build→test→deploy 三站、grep 檢查 title/date、test 擋下沒標題的文章、git diff 看懂配對 | 2026-12-16 |
 | [[labs/Lab06-從Actions紀錄除錯\|Lab06 從 Actions 紀錄除錯]] | 故意寫壞 frontmatter、build 失敗 deploy 不執行、四層路徑找錯誤、修正重新部署、git rm | 2026-12-16 |
 | [[labs/Lab05-Actions自動部署\|Lab05 Actions 自動部署]] | 官方流程檔改 3 處、開啟 Pages、push 觸發、build/deploy 兩站、網站驗收 | 2026-12-16 |
