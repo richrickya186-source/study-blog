@@ -4,6 +4,7 @@ tags: [devops, git, github, cicd, lab]
 type: lab
 course: devops
 created: 2026-12-14
+date: 2026-12-14
 updated: 2026-12-14
 ---
 

@@ -4,6 +4,7 @@ tags: [devops, setup, git, nodejs, nvm, windows]
 type: lab
 course: devops
 created: 2026-12-16
+date: 2026-12-16
 updated: 2026-12-16
 ---
 

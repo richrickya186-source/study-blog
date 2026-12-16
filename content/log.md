@@ -3,6 +3,7 @@ title: 操作日誌
 tags: [log]
 type: log
 created: 2026-12-14
+date: 2026-12-14
 updated: 2026-12-14
 ---
 
