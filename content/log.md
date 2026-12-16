@@ -28,3 +28,6 @@ raw/content/wiki 各放一份 → 只 add 讀後筆記 → diff 改標籤 → co
 
 ## [2026-12-16] lab | Lab05 Actions 自動部署（講義 3-1）
 複製 Quartz 官方 GitHub Pages 流程檔（v5→main、npx→node bootstrap-cli）→ commit → 開啟 Pages → push，第一次執行 55 秒成功，網站 richrickya186-source.github.io/study-blog 上線。見 [[labs/Lab05-Actions自動部署]]。
+
+## [2026-12-16] lab | Lab06 從 Actions 紀錄除錯（講義 3-2）
+三站筆記 #3 ✅ → 故意少一個引號 #4 ❌（build 失敗、deploy 未執行）→ 從 Build Quartz 紀錄找到 content/練習壞掉.md 第 2 行 → 修好 #5 ✅ → git rm 刪除 #6 ✅。見 [[labs/Lab06-從Actions紀錄除錯]]。
