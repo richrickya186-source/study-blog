@@ -148,8 +148,21 @@ npm -v
 
 **LTS 是什麼**：Node 偶數版（20、22、24…）會進入「長期支援」，維護約 3 年，最穩定，上課和正式專案都選它。奇數版是新功能嘗鮮版，壽命短。
 
-> [!question] 待補：我的實際輸出
-> 貼上 `nvm list`、`node -v`、`npm -v` 的結果截圖。
+> [!info] 我的實際結果
+> - Quartz 專案用 **Node.js v22.22.0**（搭配 npm 10.9.4），詳見 [[labs/Lab02-study-blog建立]]。
+> - 我先用 `nvm install lts` 裝了 LTS 版，但 Quartz 的 `.node-version` 指定 v22.22.0，所以又裝了這個版本。兩個版本並存，用 `nvm use` 切換。
+
+> [!warning] 專案指定的版本和已安裝的不同
+> 進到 Quartz 資料夾執行 `npm i` 時出現：
+> ```
+> Node.js v22.22.0 is not installed or cannot be found.
+> ```
+> 原因是專案根目錄的 `.node-version` 寫著 `v22.22.0`，nvm 2.x 會自動讀取並嘗試切換。解法：
+> ```powershell
+> Get-Content .node-version
+> nvm install 22.22.0
+> nvm use 22.22.0
+> ```
 
 > [!warning] `nvm use` 出現權限錯誤
 > 只有這一行用「以系統管理員身分執行」的 PowerShell 再跑一次。
@@ -248,7 +261,7 @@ core.quotepath=false
 ### 專案要求特定 Node 版本
 
 - 專案根目錄常有 **`.nvmrc`** 檔（裡面寫例如 `22`），代表專案指定的版本。
-- nvm-sh：在該資料夾打 `nvm use` 就會讀取它；nvm-windows：看檔案內容，手動 `nvm use 22`。
+- nvm-sh：在該資料夾打 `nvm use` 就會讀取它；nvm-windows 2.x：也會自動讀取專案的 `.node-version`，指定的版本沒裝就會報錯（我在 Quartz 遇到過，見 [[labs/Lab02-study-blog建立]]），先 `nvm install` 該版本。
 - 想和 GitHub Actions 一致，就用 workflow 裡 `node-version` 寫的版本。
 
 ---
@@ -284,6 +297,7 @@ Get-Command node | Select-Object Source
 | `nvm` 無法辨識 | 安裝沒完成，或 PowerShell 沒完全重開 | 把安裝視窗按到 Finish，關掉所有終端機重開 |
 | 下載頁找不到 nvm | 官方 repo 搬家了 | 新位置 `github.com/nvm-windows/nvm` |
 | 同時有 nvm 和 Node 安裝檔 | — | 只用 nvm，刪掉 Node 安裝檔 |
+| `Node.js v22.22.0 is not installed` | 專案的 `.node-version` 指定了沒安裝的版本 | `nvm install 22.22.0` → `nvm use 22.22.0` |
 
 ## 相關
 - [[labs/Lab01-Obsidian部落格]]：Git 安裝與設定、第一次部署

@@ -16,3 +16,6 @@ updated: 2026-12-14
 
 ## [2026-12-16] lab | Setup01 環境建置
 winget 無法使用，改從官方 GitHub 安裝 nvm for Windows 2.0.1，再用 `nvm install lts` 安裝 Node.js。整理換環境（macOS、Linux、無管理員、教室還原、網路限制）的處理方式。見 [[labs/Setup01-環境建置]]。
+
+## [2026-12-16] lab | Lab02 study-blog 建立（講義 1-1）
+clone Quartz 5 → 刪 .git/.github → git init → npm i（Node 22.22.0）→ quartz create 複製雲端課程筆記 → raw/wiki 寫進 .gitignore 並驗證 → 第一個 commit `57cfa5d`。改用 study-blog 當 Obsidian vault，加上首頁封面。見 [[labs/Lab02-study-blog建立]]。
