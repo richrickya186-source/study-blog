@@ -3,6 +3,7 @@ title: ckc102 學習筆記
 type: index
 created: 2026-12-14
 updated: 2026-12-16
+date: 2026-12-16
 ---
 
 ![ckc102 學習筆記封面](attachments/cover.svg)
