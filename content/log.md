@@ -22,3 +22,6 @@ clone Quartz 5 → 刪 .git/.github → git init → npm i（Node 22.22.0）→ 
 
 ## [2026-12-16] lab | Lab03 追蹤修改與撤回（講義 1-2）
 raw/content/wiki 各放一份 → 只 add 讀後筆記 → diff 改標籤 → commit -am → 故意存錯 → show 確認 → revert 撤回，錯誤和更正都留在紀錄。見 [[labs/Lab03-追蹤修改與撤回]]。
+
+## [2026-12-16] lab | Lab04 推上 GitHub 與同步（講義 2-1）
+建立 GitHub repo study-blog → remote add origin → push 7 筆 → 確認 raw/wiki 沒上去 → 網頁修改 → fetch → pull（fast-forward），本機與 GitHub 皆 8 筆。見 [[labs/Lab04-推上GitHub與同步]]。
