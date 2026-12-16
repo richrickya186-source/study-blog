@@ -19,3 +19,6 @@ winget 無法使用，改從官方 GitHub 安裝 nvm for Windows 2.0.1，再用 
 
 ## [2026-12-16] lab | Lab02 study-blog 建立（講義 1-1）
 clone Quartz 5 → 刪 .git/.github → git init → npm i（Node 22.22.0）→ quartz create 複製雲端課程筆記 → raw/wiki 寫進 .gitignore 並驗證 → 第一個 commit `57cfa5d`。改用 study-blog 當 Obsidian vault，加上首頁封面。見 [[labs/Lab02-study-blog建立]]。
+
+## [2026-12-16] lab | Lab03 追蹤修改與撤回（講義 1-2）
+raw/content/wiki 各放一份 → 只 add 讀後筆記 → diff 改標籤 → commit -am → 故意存錯 → show 確認 → revert 撤回，錯誤和更正都留在紀錄。見 [[labs/Lab03-追蹤修改與撤回]]。

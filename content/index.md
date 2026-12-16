@@ -23,8 +23,8 @@ updated: 2026-12-16
 | 1 | 環境建置：Git、nvm、Node.js | [[labs/Setup01-環境建置\|Setup01]] | ✅ |
 | 2 | Git 基礎與第一次部署 | [[labs/Lab01-Obsidian部落格\|Lab01]] | ✅ |
 | 3 | 建立 study-blog 版控部落格（講義 1-1） | [[labs/Lab02-study-blog建立\|Lab02]] | ✅ |
-| 4 | 追蹤讀後筆記的每一次修改（講義 1-2） | — | 進行中 |
-| 5 | 推上 GitHub 遠端儲存庫 | — | ⏳ |
+| 4 | 追蹤讀後筆記的每一次修改（講義 1-2） | [[labs/Lab03-追蹤修改與撤回\|Lab03]] | ✅ |
+| 5 | 推上 GitHub 遠端儲存庫（講義 2-1） | — | 進行中 |
 | 6 | GitHub Actions 自動建置、排錯 | — | ⏳ |
 | 7 | 在部署流程加上 test | — | ⏳ |
 | 8 | branch、PR 與合併衝突 | — | ⏳ |
@@ -33,6 +33,7 @@ updated: 2026-12-16
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab03-追蹤修改與撤回\|Lab03 追蹤修改與撤回]] | git diff、精準 commit、commit -am、git show、git revert 撤回並保留歷史 | 2026-12-16 |
 | [[labs/Lab02-study-blog建立\|Lab02 study-blog 建立]] | Quartz 5 範本變成自己的 repo、Node 版本問題、raw/wiki 不公開並驗證 | 2026-12-16 |
 | [[labs/Setup01-環境建置\|Setup01 環境建置]] | winget 失敗改用官方安裝檔、nvm 管理 Node 版本、換環境的處理方式 | 2026-12-16 |
 | [[labs/Lab01-Obsidian部落格\|Lab01 自動部署實作]] | 安裝 Git、init/add/commit/push、GitHub Pages、Actions 自動建置 | 2026-12-14 |
