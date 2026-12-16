@@ -32,12 +32,13 @@ date: 2026-12-16
 | 8 | 在部署流程加上 test（講義 4-1） | [[labs/Lab07-部署流程加上test\|Lab07]] | ✅ |
 | 9 | 用 branch 和 PR 修改部落格（講義 5-1） | [[labs/Lab08-branch與PR\|Lab08]] | ✅ |
 | 10 | 不小心推出敏感檔案時的補救（講義 5-2） | [[labs/Lab09-推錯敏感檔案的補救\|Lab09]] | ✅ |
-| 11 | 小組共用儲存庫與合併衝突（講義 6） | — | 進行中 |
+| 11 | 小組共用儲存庫與合併衝突（講義 6-1、6-2） | [[labs/Lab10-小組協作與合併衝突\|Lab10]] | ✅ |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab10-小組協作與合併衝突\|Lab10 小組協作與合併衝突]] | 共用 repo 協作者、各自開 branch 發 PR、Reviewer 審查核准、fetch + merge origin/main 解衝突、刪除標記、結尾換行造成的 diff | 2026-12-16 |
 | [[labs/Lab09-推錯敏感檔案的補救\|Lab09 推錯敏感檔案的補救]] | 先作廢金鑰、git rm + .gitignore、git show HEAD~1 舊紀錄還在、branch -D、push --delete、commit 網址仍打得開 | 2026-12-16 |
 | [[labs/Lab08-branch與PR\|Lab08 branch 與 PR]] | switch -c 開 branch、切換時檔案跟著變、push -u、PR 審查 Files changed、Merge、pull、branch -d、fetch --prune | 2026-12-16 |
 | [[labs/Lab07-部署流程加上test\|Lab07 部署流程加上 test]] | build→test→deploy 三站、grep 檢查 title/date、test 擋下沒標題的文章、git diff 看懂配對 | 2026-12-16 |

@@ -41,3 +41,6 @@ switch -c update-about → 寫關於我 commit `2d8b0c3` → 切回 main 確認�
 
 ## [2026-12-16] lab | Lab09 推錯敏感檔案的補救（講義 5-2）
 switch -c practice-mistake → 推 不該公開.md `a79f67d` → 觀念：先作廢金鑰 → git rm + .gitignore `f5cc4c6` → git show HEAD~1 內容還在 → branch -D、push --delete → commit 網址仍打得開（不屬於任何 branch）。見 [[labs/Lab09-推錯敏感檔案的補救]]。
+
+## [2026-12-16] lab | Lab10 小組協作與合併衝突（講義 6-1、6-2）
+接受 milktea0075/team-blog-directory 協作邀請 → clone → switch -c add-yo → 名錄加一行 → push -u → PR #2 指定審查者 → 核准 zavier 的 PR #1 → 主題寫具體推同一條 branch → zavier 先合併，PR #2 衝突 → fetch、merge origin/main、記事本刪標記兩行都留 `c58108f` → push → 組長合併 `8546103` → pull、branch -d、fetch --prune。講義 104 個動作全部完成。見 [[labs/Lab10-小組協作與合併衝突]]。
