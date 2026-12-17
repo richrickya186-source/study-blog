@@ -59,3 +59,6 @@ docker logs web（看到 stop/start 紀錄與 GET / 200，連 User-Agent 都看�
 
 ## [2026-12-17] lab | Lab14 Docker 掛載資料夾 volume（Docker 講義 2-2）
 rm -f web 重開 → 施工中不見（容器可寫層被刪）→ 主機 mkdir site、echo 首頁 → run -v "$PWD/site":/usr/share/nginx/html → Hello from site folder → 編輯器改 Hello again 不重開就生效 → rm -f 再重開仍是 Hello again。見 [[labs/Lab14-Docker掛載資料夾volume]]。
+
+## [2026-12-17] lab | Lab15 Dockerfile 與 docker build（Docker 講義 3-1）
+rm -f web、rm -rf site 讓出 8080 → 讀 Quartz 附的兩階段 Dockerfile（builder 裝 git 和套件、第二階段 COPY --from + COPY . . + CMD quartz build --serve）→ docker build -t study-blog:v1 . → run -d --name blog -p 8080:8080 → logs -f 看到 Started a Quartz server，小雲的學習部落格上線。見 [[labs/Lab15-Dockerfile與docker-build]]。
