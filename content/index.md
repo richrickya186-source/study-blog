@@ -38,11 +38,13 @@ date: 2026-12-17
 | 14 | Docker：容器應用的檢測 logs 與 exec（Docker 講義 2-1） | [[labs/Lab13-Docker容器檢測logs與exec\|Lab13]] | ✅ |
 | 15 | Docker：換掉容器，資料也要留著（Docker 講義 2-2） | [[labs/Lab14-Docker掛載資料夾volume\|Lab14]] | ✅ |
 | 16 | Docker：Dockerfile 與 docker build 打包部落格（Docker 講義 3-1） | [[labs/Lab15-Dockerfile與docker-build\|Lab15]] | ✅ |
+| 17 | Docker：映像檔瘦身與建置快取（Docker 講義 3-2） | [[labs/Lab16-映像檔瘦身與建置快取\|Lab16]] | ✅ |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab16-映像檔瘦身與建置快取\|Lab16 映像檔瘦身與建置快取]] | 建置快取 CACHED、.dockerignore、多階段 Dockerfile.site（1.53GB→105MB）、npm ci EUSAGE、index.md 誤刪用 git restore 救回、漏打 . 與看 image ID 除錯 | 2026-12-17 |
 | [[labs/Lab15-Dockerfile與docker-build\|Lab15 Dockerfile 與 docker build]] | 讀懂 Quartz 的兩階段 Dockerfile（FROM AS、RUN、WORKDIR、COPY、COPY --from、CMD）、build -t study-blog:v1 .、run 部落格、logs -f | 2026-12-17 |
 | [[labs/Lab14-Docker掛載資料夾volume\|Lab14 Docker 掛載資料夾 volume]] | rm -f 重開後容器內修改消失（可寫層）、主機建 site、-v "$PWD/site" 掛進 nginx、編輯器改檔即時生效、刪容器內容還在 | 2026-12-17 |
 | [[labs/Lab13-Docker容器檢測logs與exec\|Lab13 Docker 容器檢測 logs 與 exec]] | docker logs 讀懂請求紀錄與狀態碼、exec -it 進正在跑的容器、run vs exec、echo > 改首頁、exit 不會停容器 | 2026-12-17 |
