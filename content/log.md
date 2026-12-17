@@ -68,3 +68,6 @@ v1 1.53GB/371MB → 改文章重建 10 步 CACHED → 新增 .dockerignore → D
 
 ## [2026-12-17] lab | Lab17 Docker Hub 交付映像檔（Docker 講義 4-1）
 註冊 Docker Hub（yooodocker）→ docker login 直接成功但 Username 是 codespacesdev → logout 後用 device code 登入 yooodocker → tag study-blog:v2 yooodocker/study-blog:v2（同一個 ID）→ push（digest 52df543c5efb）→ 沒登入的瀏覽器確認 Public → run -p 8082:80 模擬同事 → logout。見 [[labs/Lab17-DockerHub交付映像檔]]。
+
+## [2026-12-17] lab | Lab18 Docker compose 編排檔（Docker 講義 4-2）
+rm -f blog site jolly_dhawan → 新增 compose.yaml（writer：build .、8080+3001、./content 掛載）→ compose up -d、logs -f → 改文章存檔，F5 後更新（Codespaces 的 3001 通知沒接上）→ compose ps → compose down 刪容器和網路 → rmi nginx。writer 939MB 比 v1 1.53GB 小，是 .dockerignore 的效果。Docker 講義 40 個動作全部完成。見 [[labs/Lab18-Docker-compose編排檔]]。

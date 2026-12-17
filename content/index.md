@@ -40,11 +40,13 @@ date: 2026-12-17
 | 16 | Docker：Dockerfile 與 docker build 打包部落格（Docker 講義 3-1） | [[labs/Lab15-Dockerfile與docker-build\|Lab15]] | ✅ |
 | 17 | Docker：映像檔瘦身與建置快取（Docker 講義 3-2） | [[labs/Lab16-映像檔瘦身與建置快取\|Lab16]] | ✅ |
 | 18 | Docker：推上 Docker Hub 交付映像檔（Docker 講義 4-1） | [[labs/Lab17-DockerHub交付映像檔\|Lab17]] | ✅ |
+| 19 | Docker：用 compose 編排檔管理容器（Docker 講義 4-2） | [[labs/Lab18-Docker-compose編排檔\|Lab18]] | ✅ |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab18-Docker-compose編排檔\|Lab18 Docker compose 編排檔]] | compose.yaml（build、ports、volumes）、up -d／logs -f／ps／down、改文章不重建（Codespaces 要 F5）、rmi、.dockerignore 讓 writer 比 v1 小 600MB、Docker 講義總回顧 | 2026-12-17 |
 | [[labs/Lab17-DockerHub交付映像檔\|Lab17 Docker Hub 交付映像檔]] | device code 登入、Codespaces 預設 codespacesdev 帳號的坑、tag 不是複製、push 的 Pushed/Mounted、驗證 Public、同事一行 run、logout 與存取權杖 | 2026-12-17 |
 | [[labs/Lab16-映像檔瘦身與建置快取\|Lab16 映像檔瘦身與建置快取]] | 建置快取 CACHED、.dockerignore、多階段 Dockerfile.site（1.53GB→105MB）、npm ci EUSAGE、index.md 誤刪用 git restore 救回、漏打 . 與看 image ID 除錯 | 2026-12-17 |
 | [[labs/Lab15-Dockerfile與docker-build\|Lab15 Dockerfile 與 docker build]] | 讀懂 Quartz 的兩階段 Dockerfile（FROM AS、RUN、WORKDIR、COPY、COPY --from、CMD）、build -t study-blog:v1 .、run 部落格、logs -f | 2026-12-17 |
