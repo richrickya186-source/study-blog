@@ -65,3 +65,6 @@ rm -f web、rm -rf site 讓出 8080 → 讀 Quartz 附的兩階段 Dockerfile（
 
 ## [2026-12-17] lab | Lab16 映像檔瘦身與建置快取（Docker 講義 3-2）
 v1 1.53GB/371MB → 改文章重建 10 步 CACHED → 新增 .dockerignore → Dockerfile.site 兩階段（node 建網站 → nginx:alpine 只放 public）→ npm ci 因鎖定檔不同步 EUSAGE，改成 npm install + quartz plugin install → v2 105MB/29.4MB → 8081 是 Welcome to nginx，查出 content/index.md 被誤刪，git restore 救回 → 漏打 . 沒重建（ID 沒變）→ 補上後 v2 52df543c5efb，8081 正式版上線。見 [[labs/Lab16-映像檔瘦身與建置快取]]。
+
+## [2026-12-17] lab | Lab17 Docker Hub 交付映像檔（Docker 講義 4-1）
+註冊 Docker Hub（yooodocker）→ docker login 直接成功但 Username 是 codespacesdev → logout 後用 device code 登入 yooodocker → tag study-blog:v2 yooodocker/study-blog:v2（同一個 ID）→ push（digest 52df543c5efb）→ 沒登入的瀏覽器確認 Public → run -p 8082:80 模擬同事 → logout。見 [[labs/Lab17-DockerHub交付映像檔]]。
