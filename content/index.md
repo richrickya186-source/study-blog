@@ -2,8 +2,8 @@
 title: ckc102 學習筆記
 type: index
 created: 2026-12-14
-updated: 2026-12-16
-date: 2026-12-16
+updated: 2026-12-17
+date: 2026-12-17
 ---
 
 ![ckc102 學習筆記封面](attachments/cover.svg)
@@ -33,11 +33,13 @@ date: 2026-12-16
 | 9 | 用 branch 和 PR 修改部落格（講義 5-1） | [[labs/Lab08-branch與PR\|Lab08]] | ✅ |
 | 10 | 不小心推出敏感檔案時的補救（講義 5-2） | [[labs/Lab09-推錯敏感檔案的補救\|Lab09]] | ✅ |
 | 11 | 小組共用儲存庫與合併衝突（講義 6-1、6-2） | [[labs/Lab10-小組協作與合併衝突\|Lab10]] | ✅ |
+| 12 | Docker：映像檔與容器的經典指令（Docker 講義 1-1） | [[labs/Lab11-Docker映像檔與容器\|Lab11]] | ✅ |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab11-Docker映像檔與容器\|Lab11 Docker 映像檔與容器]] | 範本建倉庫開 Codespace、docker version 主從架構、pull 分層下載、Docker 29 新版 images 欄位、run 容器做完就結束、ps / ps -a、rm | 2026-12-17 |
 | [[labs/Lab10-小組協作與合併衝突\|Lab10 小組協作與合併衝突]] | 共用 repo 協作者、各自開 branch 發 PR、Reviewer 審查核准、fetch + merge origin/main 解衝突、刪除標記、結尾換行造成的 diff | 2026-12-16 |
 | [[labs/Lab09-推錯敏感檔案的補救\|Lab09 推錯敏感檔案的補救]] | 先作廢金鑰、git rm + .gitignore、git show HEAD~1 舊紀錄還在、branch -D、push --delete、commit 網址仍打得開 | 2026-12-16 |
 | [[labs/Lab08-branch與PR\|Lab08 branch 與 PR]] | switch -c 開 branch、切換時檔案跟著變、push -u、PR 審查 Files changed、Merge、pull、branch -d、fetch --prune | 2026-12-16 |

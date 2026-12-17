@@ -44,3 +44,9 @@ switch -c practice-mistake → 推 不該公開.md `a79f67d` → 觀念：先作
 
 ## [2026-12-16] lab | Lab10 小組協作與合併衝突（講義 6-1、6-2）
 接受 milktea0075/team-blog-directory 協作邀請 → clone → switch -c add-yo → 名錄加一行 → push -u → PR #2 指定審查者 → 核准 zavier 的 PR #1 → 主題寫具體推同一條 branch → zavier 先合併，PR #2 衝突 → fetch、merge origin/main、記事本刪標記兩行都留 `c58108f` → push → 組長合併 `8546103` → pull、branch -d、fetch --prune。講義 104 個動作全部完成。見 [[labs/Lab10-小組協作與合併衝突]]。
+
+## [2026-12-17] ingest | Git 常用指令速查
+參考 iT 邦幫忙〈[Git] 常用指令表〉整理成速查筆記，依設定、遠端、日常同步、撤回、branch、合併、reset、查詢分類，標出各指令在哪個 Lab 用過，並更正原文 local/global 寫反、branch -a 說明，補上 Windows PowerShell 的差異。見 [[concepts/Git-指令速查]]。
+
+## [2026-12-17] lab | Lab11 Docker 映像檔與容器（Docker 講義 1-1）
+從範本 cxcxc-io/docker-study-blog 建立自己的倉庫 → 開 Codespace → docker version（29.9.2，Client/Server 正常）→ pull node:22-slim（解壓 329MB、壓縮 82.6MB）→ images（新版欄位對照）→ run 印出 v22.24.0 → ps / ps -a 看到 Exited (0) → rm 刪容器，映像檔還在。見 [[labs/Lab11-Docker映像檔與容器]]。
