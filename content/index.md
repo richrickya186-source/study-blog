@@ -35,11 +35,13 @@ date: 2026-12-17
 | 11 | 小組共用儲存庫與合併衝突（講義 6-1、6-2） | [[labs/Lab10-小組協作與合併衝突\|Lab10]] | ✅ |
 | 12 | Docker：映像檔與容器的經典指令（Docker 講義 1-1） | [[labs/Lab11-Docker映像檔與容器\|Lab11]] | ✅ |
 | 13 | Docker：讓別人用瀏覽器看到容器裡的網站（Docker 講義 1-2） | [[labs/Lab12-Docker容器網站與連接埠\|Lab12]] | ✅ |
+| 14 | Docker：容器應用的檢測 logs 與 exec（Docker 講義 2-1） | [[labs/Lab13-Docker容器檢測logs與exec\|Lab13]] | ✅ |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab13-Docker容器檢測logs與exec\|Lab13 Docker 容器檢測 logs 與 exec]] | docker logs 讀懂請求紀錄與狀態碼、exec -it 進正在跑的容器、run vs exec、echo > 改首頁、exit 不會停容器 | 2026-12-17 |
 | [[labs/Lab12-Docker容器網站與連接埠\|Lab12 Docker 容器網站與連接埠]] | run -d --name -p 背景跑 nginx、Codespaces 連接埠轉發與可見度、stop vs rm、start vs run、容器生命週期 | 2026-12-17 |
 | [[labs/Lab11-Docker映像檔與容器\|Lab11 Docker 映像檔與容器]] | 範本建倉庫開 Codespace、docker version 主從架構、pull 分層下載、Docker 29 新版 images 欄位、run 容器做完就結束、ps / ps -a、rm | 2026-12-17 |
 | [[labs/Lab10-小組協作與合併衝突\|Lab10 小組協作與合併衝突]] | 共用 repo 協作者、各自開 branch 發 PR、Reviewer 審查核准、fetch + merge origin/main 解衝突、刪除標記、結尾換行造成的 diff | 2026-12-16 |

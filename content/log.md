@@ -53,3 +53,6 @@ switch -c practice-mistake → 推 不該公開.md `a79f67d` → 觀念：先作
 
 ## [2026-12-17] lab | Lab12 Docker 容器網站與連接埠（Docker 講義 1-2）
 docker run -d --name web -p 8080:80 nginx（自動拉 nginx:latest，容器 0046e461a6d2）→ 連接埠分頁開 8080 看到 Welcome to nginx! → stop web（Exited、PORTS 清空、網頁連不上）→ start web（Up、設定照舊、網頁回來）。見 [[labs/Lab12-Docker容器網站與連接埠]]。
+
+## [2026-12-17] lab | Lab13 Docker 容器檢測 logs 與 exec（Docker 講義 2-1）
+docker logs web（看到 stop/start 紀錄與 GET / 200，連 User-Agent 都看得出是誰）→ exec -it web sh 進容器 → ls /usr/share/nginx/html（50x.html、index.html）→ cat 首頁 → echo 改成 Blog under construction → exit，容器照樣 Up。見 [[labs/Lab13-Docker容器檢測logs與exec]]。
