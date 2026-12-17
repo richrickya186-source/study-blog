@@ -34,11 +34,13 @@ date: 2026-12-17
 | 10 | 不小心推出敏感檔案時的補救（講義 5-2） | [[labs/Lab09-推錯敏感檔案的補救\|Lab09]] | ✅ |
 | 11 | 小組共用儲存庫與合併衝突（講義 6-1、6-2） | [[labs/Lab10-小組協作與合併衝突\|Lab10]] | ✅ |
 | 12 | Docker：映像檔與容器的經典指令（Docker 講義 1-1） | [[labs/Lab11-Docker映像檔與容器\|Lab11]] | ✅ |
+| 13 | Docker：讓別人用瀏覽器看到容器裡的網站（Docker 講義 1-2） | [[labs/Lab12-Docker容器網站與連接埠\|Lab12]] | ✅ |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab12-Docker容器網站與連接埠\|Lab12 Docker 容器網站與連接埠]] | run -d --name -p 背景跑 nginx、Codespaces 連接埠轉發與可見度、stop vs rm、start vs run、容器生命週期 | 2026-12-17 |
 | [[labs/Lab11-Docker映像檔與容器\|Lab11 Docker 映像檔與容器]] | 範本建倉庫開 Codespace、docker version 主從架構、pull 分層下載、Docker 29 新版 images 欄位、run 容器做完就結束、ps / ps -a、rm | 2026-12-17 |
 | [[labs/Lab10-小組協作與合併衝突\|Lab10 小組協作與合併衝突]] | 共用 repo 協作者、各自開 branch 發 PR、Reviewer 審查核准、fetch + merge origin/main 解衝突、刪除標記、結尾換行造成的 diff | 2026-12-16 |
 | [[labs/Lab09-推錯敏感檔案的補救\|Lab09 推錯敏感檔案的補救]] | 先作廢金鑰、git rm + .gitignore、git show HEAD~1 舊紀錄還在、branch -D、push --delete、commit 網址仍打得開 | 2026-12-16 |

@@ -50,3 +50,6 @@ switch -c practice-mistake → 推 不該公開.md `a79f67d` → 觀念：先作
 
 ## [2026-12-17] lab | Lab11 Docker 映像檔與容器（Docker 講義 1-1）
 從範本 cxcxc-io/docker-study-blog 建立自己的倉庫 → 開 Codespace → docker version（29.9.2，Client/Server 正常）→ pull node:22-slim（解壓 329MB、壓縮 82.6MB）→ images（新版欄位對照）→ run 印出 v22.24.0 → ps / ps -a 看到 Exited (0) → rm 刪容器，映像檔還在。見 [[labs/Lab11-Docker映像檔與容器]]。
+
+## [2026-12-17] lab | Lab12 Docker 容器網站與連接埠（Docker 講義 1-2）
+docker run -d --name web -p 8080:80 nginx（自動拉 nginx:latest，容器 0046e461a6d2）→ 連接埠分頁開 8080 看到 Welcome to nginx! → stop web（Exited、PORTS 清空、網頁連不上）→ start web（Up、設定照舊、網頁回來）。見 [[labs/Lab12-Docker容器網站與連接埠]]。
