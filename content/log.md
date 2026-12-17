@@ -56,3 +56,6 @@ docker run -d --name web -p 8080:80 nginx（自動拉 nginx:latest，容器 0046
 
 ## [2026-12-17] lab | Lab13 Docker 容器檢測 logs 與 exec（Docker 講義 2-1）
 docker logs web（看到 stop/start 紀錄與 GET / 200，連 User-Agent 都看得出是誰）→ exec -it web sh 進容器 → ls /usr/share/nginx/html（50x.html、index.html）→ cat 首頁 → echo 改成 Blog under construction → exit，容器照樣 Up。見 [[labs/Lab13-Docker容器檢測logs與exec]]。
+
+## [2026-12-17] lab | Lab14 Docker 掛載資料夾 volume（Docker 講義 2-2）
+rm -f web 重開 → 施工中不見（容器可寫層被刪）→ 主機 mkdir site、echo 首頁 → run -v "$PWD/site":/usr/share/nginx/html → Hello from site folder → 編輯器改 Hello again 不重開就生效 → rm -f 再重開仍是 Hello again。見 [[labs/Lab14-Docker掛載資料夾volume]]。
