@@ -92,3 +92,6 @@ default.conf 加 8081 /stub_status、compose ports 加 8081:8081 → up -d 重�
 
 ## [2026-12-18] lab | Lab25 Prometheus 查詢與 rate 畫圖（Prometheus 講義 2-2）
 Query 查 nginx_up = 1（Result series 1）→ nginx_http_requests_total 122 → 134（只會增加）→ rate(nginx_http_requests_total[1m]) = 0.2000145（每 5 秒抓一次的底線，結果拿掉原名）→ Graph 15m 0.2 平線 → 8080 連按 F5 後階梯爬到約 0.64。單元二完成。見 [[labs/Lab25-Prometheus查詢與rate畫圖]]。
+
+## [2026-12-18] lab | Lab26 Prometheus 網站掛了自動告警（Prometheus 講義 3-1）
+新增 prometheus/alert-rules.yml（CxcxcWebDown：nginx_up == 0、for 30s）→ prometheus.yml 加 rule_files → restart cxcxc-prometheus → Alerts 頁 INACTIVE (1) → stop cxcxc-web：Pending（8.82s）→ Firing（41.697s）→ start cxcxc-web：回 Inactive。見 [[labs/Lab26-Prometheus網站掛了自動告警]]。
