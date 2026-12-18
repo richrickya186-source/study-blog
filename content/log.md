@@ -71,3 +71,9 @@ v1 1.53GB/371MB → 改文章重建 10 步 CACHED → 新增 .dockerignore → D
 
 ## [2026-12-17] lab | Lab18 Docker compose 編排檔（Docker 講義 4-2）
 rm -f blog site jolly_dhawan → 新增 compose.yaml（writer：build .、8080+3001、./content 掛載）→ compose up -d、logs -f → 改文章存檔，F5 後更新（Codespaces 的 3001 通知沒接上）→ compose ps → compose down 刪容器和網路 → rmi nginx。writer 939MB 比 v1 1.53GB 小，是 .dockerignore 的效果。Docker 講義 40 個動作全部完成。見 [[labs/Lab18-Docker-compose編排檔]]。
+
+## [2026-12-18] lab | Lab19 從零寫 Dockerfile（Docker 單元五 5-1）
+mkdir web、web/default.conf（補 .html、/healthz）、新文章 cloud-ai-big-picture.md → web/Dockerfile 一個 FROM，cxcxc-web:v1 的 /healthz 回 ok 但文章是 Markdown 原文 → 兩個 FROM（第一段用修好的 npm install 寫法），v2 文章排版好 → cat Dockerfile 對照，Quartz 那份少了 EXPOSE。見 [[labs/Lab19-從零寫Dockerfile]]。
+
+## [2026-12-18] concept | Lab20 多個服務的地圖（Docker 單元五 5-2）
+概念小節：瀏覽器從主機 8080 進網站容器 80；同一份編排檔的服務接在 cxcxc_default；容器裡的 localhost 是自己；容器之間用服務名字 http://cxcxc-web/healthz。見 [[labs/Lab20-多個服務的地圖]]。
