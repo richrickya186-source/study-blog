@@ -77,3 +77,6 @@ mkdir web、web/default.conf（補 .html、/healthz）、新文章 cloud-ai-big-
 
 ## [2026-12-18] concept | Lab20 多個服務的地圖（Docker 單元五 5-2）
 概念小節：瀏覽器從主機 8080 進網站容器 80；同一份編排檔的服務接在 cxcxc_default；容器裡的 localhost 是自己；容器之間用服務名字 http://cxcxc-web/healthz。見 [[labs/Lab20-多個服務的地圖]]。
+
+## [2026-12-18] lab | Lab21 多服務 compose 與健康檢查（Docker 單元五 5-3）
+compose.cxcxc.yaml 放 cxcxc-web 和 cxcxc-checker → up -d、ps → checker 打 localhost:8080 全是 000（假警報）→ 改 http://cxcxc-web/healthz 變 200、network ls 看到 cxcxc_default → stop cxcxc-web 變 000、start 回 200 → down（checker 等 10.2 秒）。單元五 41～50 全部完成。見 [[labs/Lab21-多服務compose與健康檢查]]。

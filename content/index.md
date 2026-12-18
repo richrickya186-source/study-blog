@@ -43,11 +43,13 @@ date: 2026-12-17
 | 19 | Docker：用 compose 編排檔管理容器（Docker 講義 4-2） | [[labs/Lab18-Docker-compose編排檔\|Lab18]] | ✅ |
 | 20 | Docker：從零寫 Dockerfile 打造 cxcxc-web（單元五 5-1） | [[labs/Lab19-從零寫Dockerfile\|Lab19]] | ✅ |
 | 21 | Docker：多個服務的地圖（單元五 5-2，概念） | [[labs/Lab20-多個服務的地圖\|Lab20]] | ✅ |
+| 22 | Docker：多服務 compose 與健康檢查（單元五 5-3） | [[labs/Lab21-多服務compose與健康檢查\|Lab21]] | ✅ |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab21-多服務compose與健康檢查\|Lab21 多服務 compose 與健康檢查]] | compose.cxcxc.yaml（name、container_name、build context/dockerfile、image、command）、localhost 假警報 000、服務名字 200、stop/start 單一服務、down 寬限 10 秒、docker network ls | 2026-12-18 |
 | [[labs/Lab20-多個服務的地圖\|Lab20 多個服務的地圖]] | 主機的門 8080、compose 網路 cxcxc_default、容器裡的 localhost 是自己、同網路用服務名字 cxcxc-web 連 80 | 2026-12-18 |
 | [[labs/Lab19-從零寫Dockerfile\|Lab19 從零寫 Dockerfile]] | nginx default.conf（補 .html、/healthz）、一個 FROM（RUN nginx -t、EXPOSE）、兩個 FROM 只搬 public、npm ci 改修好寫法、讀懂 Quartz Dockerfile 少了 EXPOSE | 2026-12-18 |
 | [[labs/Lab18-Docker-compose編排檔\|Lab18 Docker compose 編排檔]] | compose.yaml（build、ports、volumes）、up -d／logs -f／ps／down、改文章不重建（Codespaces 要 F5）、rmi、.dockerignore 讓 writer 比 v1 小 600MB、Docker 講義總回顧 | 2026-12-17 |
