@@ -47,12 +47,14 @@ date: 2026-12-17
 | 23 | Prometheus：開好練習網站，看懂它哪裡可以被監控（Prometheus 講義 1-1） | [[labs/Lab22-Prometheus開好練習網站\|Lab22]] | ✅ |
 | 24 | Prometheus：讓網站報出狀態，exporter 轉成 metrics（Prometheus 講義 1-2） | [[labs/Lab23-Prometheus狀態頁與exporter\|Lab23]] | ✅ |
 | 25 | Prometheus：每 5 秒抓取，Target health 確認 UP（Prometheus 講義 2-1） | [[labs/Lab24-Prometheus每5秒抓取\|Lab24]] | ✅ |
-| 26 | Prometheus：查詢與 rate 畫圖（Prometheus 講義 2-2） | — | 進行中 |
+| 26 | Prometheus：PromQL 查詢、rate 與 Graph（Prometheus 講義 2-2） | [[labs/Lab25-Prometheus查詢與rate畫圖\|Lab25]] | ✅ |
+| 27 | Prometheus：網站掛了自動告警（Prometheus 講義 3-1） | — | 進行中 |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab25-Prometheus查詢與rate畫圖\|Lab25 Prometheus 查詢與 rate 畫圖]] | PromQL 查 nginx_up、series 與標籤、counter 只說得出總數、rate(...[1m]) 底線 0.2、rate 拿掉原名、Graph 15m、F5 後階梯爬到 0.64、rate 一分鐘延遲、圖表時間是 UTC | 2026-12-18 |
 | [[labs/Lab24-Prometheus每5秒抓取\|Lab24 Prometheus 每 5 秒抓取]] | prometheus.yml（scrape_interval、job_name、targets 自動補 /metrics）、pull 模式、compose 加 prom/prometheus:v3.5.0 掛載 /etc/prometheus、三服務 Up、Target health 1/1 UP 與 job/instance 標籤 | 2026-12-18 |
 | [[labs/Lab23-Prometheus狀態頁與exporter\|Lab23 Prometheus 狀態頁與 exporter]] | nginx stub_status 開在 8081、改 ports 要 up -d 不能 restart、nginx-prometheus-exporter 與 SCRAPE_URI、up -d 只動該動的、9113/metrics 的 HELP/TYPE/label、nginx_up 與 nginx_http_requests_total（counter）、exporter 自己也算請求 | 2026-12-18 |
 | [[labs/Lab22-Prometheus開好練習網站\|Lab22 Prometheus 開好練習網站]] | 範本 cxcxc-monitoring-lab 開 Codespace、整門課的監控路線（nginx→exporter→Prometheus）、compose.yaml 五個設定、compose up -d／ps、命名規則、連接埠轉發 8080 | 2026-12-18 |

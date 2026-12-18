@@ -89,3 +89,6 @@ default.conf 加 8081 /stub_status、compose ports 加 8081:8081 → up -d 重�
 
 ## [2026-12-18] lab | Lab24 Prometheus 每 5 秒抓取（Prometheus 講義 2-1）
 新增 prometheus/prometheus.yml（scrape_interval 5s、job_name cxcxc-web、targets cxcxc-exporter:9113）→ compose 加 cxcxc-prometheus（v3.5.0、9090、./prometheus:/etc/prometheus:ro）→ up -d，三個容器 Up（web、exporter 沒重建）→ 9090 Status → Target health：cxcxc-web 1/1 up、Endpoint 自動補 /metrics、State UP。見 [[labs/Lab24-Prometheus每5秒抓取]]。
+
+## [2026-12-18] lab | Lab25 Prometheus 查詢與 rate 畫圖（Prometheus 講義 2-2）
+Query 查 nginx_up = 1（Result series 1）→ nginx_http_requests_total 122 → 134（只會增加）→ rate(nginx_http_requests_total[1m]) = 0.2000145（每 5 秒抓一次的底線，結果拿掉原名）→ Graph 15m 0.2 平線 → 8080 連按 F5 後階梯爬到約 0.64。單元二完成。見 [[labs/Lab25-Prometheus查詢與rate畫圖]]。
