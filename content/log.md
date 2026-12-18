@@ -86,3 +86,6 @@ compose.cxcxc.yaml 放 cxcxc-web 和 cxcxc-checker → up -d、ps → checker �
 
 ## [2026-12-18] lab | Lab23 Prometheus 狀態頁與 exporter（Prometheus 講義 1-2）
 default.conf 加 8081 /stub_status、compose ports 加 8081:8081 → up -d 重建網站 → stub_status 看到 Active 4、6 6 6，F5 一直加（counter）→ compose 加 cxcxc-exporter（SCRAPE_URI=http://cxcxc-web:8081/stub_status、9113）→ up -d：網站 Running、exporter Started → 9113/metrics：nginx_up 1、nginx_http_requests_total 9 → 8080 按 5 次 F5 後 16。見 [[labs/Lab23-Prometheus狀態頁與exporter]]。
+
+## [2026-12-18] lab | Lab24 Prometheus 每 5 秒抓取（Prometheus 講義 2-1）
+新增 prometheus/prometheus.yml（scrape_interval 5s、job_name cxcxc-web、targets cxcxc-exporter:9113）→ compose 加 cxcxc-prometheus（v3.5.0、9090、./prometheus:/etc/prometheus:ro）→ up -d，三個容器 Up（web、exporter 沒重建）→ 9090 Status → Target health：cxcxc-web 1/1 up、Endpoint 自動補 /metrics、State UP。見 [[labs/Lab24-Prometheus每5秒抓取]]。
