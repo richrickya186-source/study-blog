@@ -95,3 +95,6 @@ Query 查 nginx_up = 1（Result series 1）→ nginx_http_requests_total 122 →
 
 ## [2026-12-18] lab | Lab26 Prometheus 網站掛了自動告警（Prometheus 講義 3-1）
 新增 prometheus/alert-rules.yml（CxcxcWebDown：nginx_up == 0、for 30s）→ prometheus.yml 加 rule_files → restart cxcxc-prometheus → Alerts 頁 INACTIVE (1) → stop cxcxc-web：Pending（8.82s）→ Firing（41.697s）→ start cxcxc-web：回 Inactive。見 [[labs/Lab26-Prometheus網站掛了自動告警]]。
+
+## [2026-12-18] lab | Lab27 Prometheus 流量暴增告警（Prometheus 講義 3-2）
+alert-rules.yml 加 CxcxcTrafficSpike（rate(nginx_http_requests_total[1m]) > 5、for 30s）→ restart → INACTIVE (2) → while true curl localhost:8080 → 曲線衝到約 110/秒，Firing（Value 79.2）→ Ctrl+C，約 1 分鐘回 0.2、INACTIVE (2) → docker compose down。Prometheus 講義 29 個動作全部完成。見 [[labs/Lab27-Prometheus流量暴增告警]]。
