@@ -98,3 +98,6 @@ Query 查 nginx_up = 1（Result series 1）→ nginx_http_requests_total 122 →
 
 ## [2026-12-18] lab | Lab27 Prometheus 流量暴增告警（Prometheus 講義 3-2）
 alert-rules.yml 加 CxcxcTrafficSpike（rate(nginx_http_requests_total[1m]) > 5、for 30s）→ restart → INACTIVE (2) → while true curl localhost:8080 → 曲線衝到約 110/秒，Firing（Value 79.2）→ Ctrl+C，約 1 分鐘回 0.2、INACTIVE (2) → docker compose down。Prometheus 講義 29 個動作全部完成。見 [[labs/Lab27-Prometheus流量暴增告警]]。
+
+## [2026-12-18] concept | Docker、Prometheus 概念卡
+整理 Lab11～Lab27：Docker（映像檔與容器、生命週期、連接埠與 localhost 陷阱、-v 掛載、Dockerfile 與多階段建置、Docker Hub、compose）；Prometheus（架構、exporter、pull 模式、Gauge 與 Counter、label、PromQL 與 rate、告警規則與 for）。首頁概念卡新增「容器與監控」，DevOps 工具鏈加上連結。見 [[concepts/Docker]]、[[concepts/Prometheus]]。

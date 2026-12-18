@@ -96,6 +96,10 @@ date: 2026-12-17
 - [[concepts/GitHub-Actions]]：GitHub 內建的 CI/CD，用 YAML 寫 workflow
 - [[concepts/GitHub-Pages]]：GitHub 免費的靜態網站託管
 
+**容器與監控**
+- [[concepts/Docker]]：把程式和執行環境打包成映像檔，到哪都跑出一樣的容器
+- [[concepts/Prometheus]]：每幾秒抓一次服務的數字，查詢、畫圖、自動告警
+
 **寫作與網站工具**
 - [[concepts/Markdown]]：純文字標記語言，所有筆記的格式
 - [[concepts/Obsidian]]：以本機 Markdown 資料夾為資料庫的筆記軟體
