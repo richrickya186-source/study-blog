@@ -80,3 +80,6 @@ mkdir web、web/default.conf（補 .html、/healthz）、新文章 cloud-ai-big-
 
 ## [2026-12-18] lab | Lab21 多服務 compose 與健康檢查（Docker 單元五 5-3）
 compose.cxcxc.yaml 放 cxcxc-web 和 cxcxc-checker → up -d、ps → checker 打 localhost:8080 全是 000（假警報）→ 改 http://cxcxc-web/healthz 變 200、network ls 看到 cxcxc_default → stop cxcxc-web 變 000、start 回 200 → down（checker 等 10.2 秒）。單元五 41～50 全部完成。見 [[labs/Lab21-多服務compose與健康檢查]]。
+
+## [2026-12-18] lab | Lab22 Prometheus 開好練習網站（Prometheus 講義 1-1）
+從範本 cxcxc-io/cxcxc-monitoring-lab 建自己的 repo → 開 Codespace、信任資料夾 → 讀 compose.yaml（name、服務名、nginx:1.30.9-alpine、8080:80、volumes :ro）→ docker compose up -d（Network cxcxc_default、cxcxc-cxcxc-web-1 Started）→ ps Up、8080->80 → 連接埠 8080 看到 cxcxc 雲育鏈首頁。見 [[labs/Lab22-Prometheus開好練習網站]]。

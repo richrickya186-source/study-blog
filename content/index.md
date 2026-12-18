@@ -44,11 +44,13 @@ date: 2026-12-17
 | 20 | Docker：從零寫 Dockerfile 打造 cxcxc-web（單元五 5-1） | [[labs/Lab19-從零寫Dockerfile\|Lab19]] | ✅ |
 | 21 | Docker：多個服務的地圖（單元五 5-2，概念） | [[labs/Lab20-多個服務的地圖\|Lab20]] | ✅ |
 | 22 | Docker：多服務 compose 與健康檢查（單元五 5-3） | [[labs/Lab21-多服務compose與健康檢查\|Lab21]] | ✅ |
+| 23 | Prometheus：開好練習網站，看懂它哪裡可以被監控（Prometheus 講義 1-1） | [[labs/Lab22-Prometheus開好練習網站\|Lab22]] | ✅ |
 
 ## 實作紀錄 labs
 
 | 筆記 | 內容 | 日期 |
 |---|---|---|
+| [[labs/Lab22-Prometheus開好練習網站\|Lab22 Prometheus 開好練習網站]] | 範本 cxcxc-monitoring-lab 開 Codespace、整門課的監控路線（nginx→exporter→Prometheus）、compose.yaml 五個設定、compose up -d／ps、命名規則、連接埠轉發 8080 | 2026-12-18 |
 | [[labs/Lab21-多服務compose與健康檢查\|Lab21 多服務 compose 與健康檢查]] | compose.cxcxc.yaml（name、container_name、build context/dockerfile、image、command）、localhost 假警報 000、服務名字 200、stop/start 單一服務、down 寬限 10 秒、docker network ls | 2026-12-18 |
 | [[labs/Lab20-多個服務的地圖\|Lab20 多個服務的地圖]] | 主機的門 8080、compose 網路 cxcxc_default、容器裡的 localhost 是自己、同網路用服務名字 cxcxc-web 連 80 | 2026-12-18 |
 | [[labs/Lab19-從零寫Dockerfile\|Lab19 從零寫 Dockerfile]] | nginx default.conf（補 .html、/healthz）、一個 FROM（RUN nginx -t、EXPOSE）、兩個 FROM 只搬 public、npm ci 改修好寫法、讀懂 Quartz Dockerfile 少了 EXPOSE | 2026-12-18 |
